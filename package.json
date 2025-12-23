@@ -1,0 +1,19 @@
+{
+  "name": "l8-nodebase",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "scripts": {
+    "start": "DOTENV_CONFIG_PATH=.env.development nodemon -r dotenv/config index.js",
+    "build": "DOTENV_CONFIG_PATH=.env.production node -r dotenv/config index.js",
+    "deploy": "DOTENV_CONFIG_PATH=.env.domain node -r dotenv/config index.js",
+    "use": "DOTENV_CONFIG_PATH=.env.development node -r dotenv/config use.js",
+    "bcrypt": "DOTENV_CONFIG_PATH=.env.development node -r dotenv/config bcryptTest.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
